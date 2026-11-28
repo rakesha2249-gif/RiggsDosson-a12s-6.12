@@ -1,0 +1,20 @@
+// SPDX-License-Identifier: GPL-2.0
+/* Reference only; do not include until bootloader reservations and
+ * Linux 6.12 driver bindings have been reconciled.
+ * Fixed regions corroborated by A217F /proc/iomem and legacy DTS.
+ */
+/ {
+	reserved-memory {
+		#address-cells = <2>;
+		#size-cells = <1>;
+		ranges;
+
+		modem@d0000000 { reg = <0 0xd0000000 0x08800000>; };
+		audio@ec000000 { reg = <0 0xec000000 0x00400000>; };
+		camera@ed210000 { reg = <0 0xed210000 0x00100000>; };
+		tee@ed310000 { reg = <0 0xed310000 0x00002000>; };
+		gnss@ee000000 { reg = <0 0xee000000 0x00600000>; };
+		framebuffer@fa000000 { reg = <0 0xfa000000 0x01400000>; };
+		sensorhub@fd000000 { reg = <0 0xfd000000 0x00050000>; };
+	};
+};
