@@ -1,0 +1,16 @@
+// SPDX-License-Identifier: GPL-2.0
+/* Experimental SM-A217F board skeleton. NOT FOR FLASHING.
+ * RAM map and reserved memory must be verified against stock A21s DTB.
+ * Board-specific power, storage, display and peripheral bindings pending.
+ */
+/dts-v1/;
+#include "exynos850.dtsi"
+
+/ {
+	model = "Samsung Galaxy A21s (experimental)";
+	compatible = "samsung,a217f", "samsung,a21s", "samsung,exynos850";
+};
+
+&oscclk {
+	clock-frequency = <26000000>;
+};
